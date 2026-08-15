@@ -78,6 +78,7 @@ CNN_Face_Attendance/
 - source venv/bin/activate
 
 - python backend/app.py
+  
 
-##Login Passsword
+#Login Passsword
 - contact : bonalasairam26062005@gmail.com
