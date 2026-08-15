@@ -73,6 +73,8 @@ CNN_Face_Attendance/
 ```
 
 ## How to run?
-cd ~/Documents/CNN_Face_Attendance /n
-source venv/bin/activate /n
-python backend/app.py
+|cd ~/Documents/CNN_Face_Attendance|
+
+|source venv/bin/activate|
+
+|python backend/app.py|
