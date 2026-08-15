@@ -1,42 +1,33 @@
 # Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
 venv/
 .venv/
-__pycache__/
-*.pyc
+env/
+
+# Datasets / personal face images
+dataset/
+
+# Generated embeddings
+embeddings/
+
+# Attendance / student data
+attendance.csv
+students.csv
+backend/students.csv
+
+# Python environment files
+.python-version
 
 # macOS
 .DS_Store
 
-# Environment / secrets
-.env
-*.env
+# IDE
+.vscode/
+.idea/
 
-# Python logs
-*.log
-
-# Generated attendance data
-attendance.csv
-
-# Face datasets
-dataset/
-
-# Trained models
-model/*.h5
-model/*.keras
-
-# Student / biometric data
-embeddings/
-students.csv
-backend/students.csv
-
-# Attendance data
-attendance.csv
-backend/attendance.csv
-
-# Face dataset
-dataset/
-backend/dataset/
-
-# Trained models
-model/*.h5
-model/*.keras
+# Jupyter
+.ipynb_checkpoints/
