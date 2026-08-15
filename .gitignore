@@ -1,0 +1,42 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Environment / secrets
+.env
+*.env
+
+# Python logs
+*.log
+
+# Generated attendance data
+attendance.csv
+
+# Face datasets
+dataset/
+
+# Trained models
+model/*.h5
+model/*.keras
+
+# Student / biometric data
+embeddings/
+students.csv
+backend/students.csv
+
+# Attendance data
+attendance.csv
+backend/attendance.csv
+
+# Face dataset
+dataset/
+backend/dataset/
+
+# Trained models
+model/*.h5
+model/*.keras
