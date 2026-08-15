@@ -70,3 +70,9 @@ CNN_Face_Attendance/
 ├── requirements.txt
 ├── README.md
 └── .gitignore
+```
+
+## How to run?
+cd ~/Documents/CNN_Face_Attendance
+source venv/bin/activate
+python backend/app.py
