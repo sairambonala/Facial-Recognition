@@ -70,3 +70,44 @@ CNN_Face_Attendance/
 ├── requirements.txt
 ├── README.md
 └── .gitignore
+```
+
+## Requirements
+
+Before running the project, make sure the following software and hardware requirements are available.
+
+### Software Requirements
+
+- **Python 3.12** or later
+- **pip** (Python package manager)
+- **Git**
+- **Web browser** such as Google Chrome, Safari, or Firefox
+- **macOS, Linux, or another Python-compatible operating system**
+
+### Hardware Requirements
+
+- A working **camera or webcam**
+- Minimum **4 GB RAM**
+- Recommended **8 GB RAM or higher**
+- Sufficient storage for the Python environment, dependencies, and face datasets
+
+### Python Dependencies
+
+All required Python packages are listed in the `requirements.txt` file.
+
+The main dependencies include:
+
+- **TensorFlow 2.20.0** – Deep learning and CNN-based face recognition
+- **Keras 3.13.0** – Neural network development
+- **OpenCV 4.12.0** – Face detection, recognition, and camera processing
+- **Flask 3.1.2** – Backend web server
+- **Flask-CORS 6.0.2** – Cross-Origin Resource Sharing support
+- **NumPy 2.2.6** – Numerical and array operations
+- **SciPy 1.17.0** – Scientific and numerical computing
+- **Pillow 12.1.0** – Image processing
+- **Pandas** – Data processing and CSV file handling
+
+Install all Python dependencies using:
+
+```bash
+pip install -r requirements.txt
