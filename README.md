@@ -108,21 +108,25 @@ cd Facial-Recognition
 ```
 2. Create a virtual environment
 Python 3.12 is recommended.
-python3.12 -m venv venv
+
+- python3.12 -m venv venv
 
 
 4. Activate the virtual environment macOS / Linux:
 
-source venv/bin/activate
+- source venv/bin/activate
 
-5. Install dependencies
-pip install -r requirements.txt
+5. Install dependencies:
+
+- pip install -r requirements.txt
 
 ## Running the Project
 1. Activate the virtual environment
-source venv/bin/activate
-2. Start the Flask application
-python backend/app.py
+
+- source venv/bin/activate
+3. Start the Flask application
+
+- python backend/app.py
 
 
 #Login Passsword (Demo)
