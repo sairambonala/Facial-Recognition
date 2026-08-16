@@ -151,3 +151,7 @@ Run the backend application:
 ```bash
 python backend/app.py
 ```
+
+### Demo Login Credentials
+1. Username:admin
+   Password:me
