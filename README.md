@@ -81,4 +81,5 @@ CNN_Face_Attendance/
   
 
 #Login Passsword
-- contact : bonalasairam26062005@gmail.com
+- Username : admin
+- Password : me
