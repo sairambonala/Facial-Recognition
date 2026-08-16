@@ -73,13 +73,58 @@ CNN_Face_Attendance/
 ```
 
 ## How to run?
-- cd ~/Documents/CNN_Face_Attendance
+## Requirements
 
-- source venv/bin/activate
+Before running the project, make sure the following are installed:
 
-- python backend/app.py
-  
+- Python 3.12
+- pip
+- Git
+- A working camera/webcam
+- macOS, Linux, or another Python-compatible operating system
 
-#Login Passsword
+### Python Dependencies
+
+The project dependencies are listed in `requirements.txt`.
+
+Main libraries used:
+
+- TensorFlow 2.20.0
+- Keras 3.13.0
+- OpenCV 4.12.0
+- Flask 3.1.2
+- Flask-CORS 6.0.2
+- NumPy 2.2.6
+- SciPy 1.17.0
+- Pillow 12.1.0
+
+## Installation
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/sairambonala/Facial-Recognition.git
+cd Facial-Recognition
+```
+2. Create a virtual environment
+Python 3.12 is recommended.
+python3.12 -m venv venv
+
+
+4. Activate the virtual environment macOS / Linux:
+
+source venv/bin/activate
+
+5. Install dependencies
+pip install -r requirements.txt
+
+## Running the Project
+1. Activate the virtual environment
+source venv/bin/activate
+2. Start the Flask application
+python backend/app.py
+
+
+#Login Passsword (Demo)
 - Username : admin
 - Password : me
