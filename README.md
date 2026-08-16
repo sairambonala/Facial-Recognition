@@ -153,5 +153,5 @@ python backend/app.py
 ```
 
 ### Demo Login Credentials
-1. Username:admin
-   Password:me
+   - Username:admin
+   - Password:me
